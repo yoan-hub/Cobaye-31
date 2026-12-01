@@ -514,7 +514,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &15320434
 MonoBehaviour:
@@ -529,7 +529,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!4 &15320439 stripped
 Transform:
@@ -15143,7 +15143,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 603697735}
   operation: 2
 --- !u!114 &370288523
 MonoBehaviour:
@@ -15158,7 +15158,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &370288528
 MonoBehaviour:
@@ -15444,7 +15444,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &384474070
 MonoBehaviour:
@@ -15459,7 +15459,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!4 &384474075 stripped
 Transform:
@@ -23544,7 +23544,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 1
 --- !u!114 &687000867
 MonoBehaviour:
@@ -23611,7 +23611,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 0
 --- !u!114 &687000869
 MonoBehaviour:
@@ -28790,7 +28790,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &836044788
 MonoBehaviour:
@@ -28805,7 +28805,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!4 &836044793 stripped
 Transform:
@@ -33036,7 +33036,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1022930315
 MonoBehaviour:
@@ -33051,7 +33051,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!4 &1022930320 stripped
 Transform:
@@ -35115,7 +35115,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 1
 --- !u!114 &1079183010
 MonoBehaviour:
@@ -35182,7 +35182,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 0
 --- !u!114 &1079183012
 MonoBehaviour:
@@ -39619,7 +39619,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1213140473
 MonoBehaviour:
@@ -42332,7 +42332,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1306328222
 MonoBehaviour:
@@ -42347,7 +42347,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!4 &1306328227 stripped
 Transform:
@@ -43320,7 +43320,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1337948545
 MonoBehaviour:
@@ -46302,7 +46302,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 1
 --- !u!114 &1427289422
 MonoBehaviour:
@@ -46369,7 +46369,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 0
 --- !u!114 &1427289424
 MonoBehaviour:
@@ -46968,7 +46968,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1450737078
 MonoBehaviour:
@@ -50801,7 +50801,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1575938027
 MonoBehaviour:
@@ -52466,7 +52466,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1627359875
 MonoBehaviour:
@@ -53427,7 +53427,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &1659182796
 MonoBehaviour:
@@ -53442,7 +53442,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!114 &1659182801
 MonoBehaviour:
@@ -53457,7 +53457,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 27864739}
   operation: 1
 --- !u!114 &1659182802
 MonoBehaviour:
@@ -53472,7 +53472,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 27864739}
   operation: 0
 --- !u!1001 &1659213711
 PrefabInstance:
@@ -63097,7 +63097,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 0
 --- !u!114 &2029124438
 MonoBehaviour:
@@ -63177,7 +63177,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 1416693628}
   operation: 1
 --- !u!1001 &2030860666
 PrefabInstance:
@@ -63367,7 +63367,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &2040540301
 MonoBehaviour:
@@ -63382,7 +63382,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 27864739}
   operation: 2
 --- !u!114 &2040540306
 MonoBehaviour:
@@ -65940,7 +65940,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 1
 --- !u!114 &2134405814
 MonoBehaviour:
@@ -65955,7 +65955,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 465979805}
   operation: 0
 --- !u!4 &2134405819 stripped
 Transform:
@@ -65975,7 +65975,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 603697735}
   operation: 1
 --- !u!114 &2134405821
 MonoBehaviour:
@@ -65990,7 +65990,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: ColliderEventSystem::ColliderEventSystem.GameObjectAction
   targetMode: 1
-  target: {fileID: 0}
+  target: {fileID: 603697735}
   operation: 0
 --- !u!4 &2134565523 stripped
 Transform:
