@@ -3548,7 +3548,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -140, y: -202}
+  m_AnchoredPosition: {x: -140, y: -178}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &472067450
@@ -3573,8 +3573,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Fait attention au machines et bonne chance!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
-  m_sharedMaterial: {fileID: -385696638685143300, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4933,7 +4933,7 @@ MonoBehaviour:
       m_Calls: []
   m_text: "Raprochez vous de la fen\xEAtre \npour parler au prisonnier."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
@@ -5000,7 +5000,7 @@ MonoBehaviour:
   m_margin: {x: 0, y: 0, z: 0, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
-  m_hasFontAssetChanged: 0
+  m_hasFontAssetChanged: 1
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
 --- !u!222 &613366055
@@ -9772,7 +9772,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -161, y: -175}
+  m_AnchoredPosition: {x: -161, y: -137}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &879774320
@@ -9798,8 +9798,8 @@ MonoBehaviour:
   m_text: "Pour t'\xE9chapper, tu va devoir, ramasser des cl\xE9s, ouvrir des portes
     et hacker des terminals."
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
-  m_sharedMaterial: {fileID: -385696638685143300, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -10149,8 +10149,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: tasks
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -17134,8 +17134,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Appuyez sur E pour interagir '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -19602,8 +19602,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Appuyez sur SPACE pour sortir '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -25209,7 +25209,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 0.1764706}
+  m_Color: {r: 0.6039216, g: 0, b: 0, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -25397,8 +25397,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Utilise les cages pour te cacher!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
-  m_sharedMaterial: {fileID: -385696638685143300, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -26004,7 +26004,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.38679248, g: 0.37402102, b: 0.37402102, a: 0.02745098}
+  m_Color: {r: 1, g: 0, b: 0, a: 0.02745098}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -26702,8 +26702,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e7160e3feaef14f48b29b5ec830d5aee, type: 2}
+  m_sharedMaterial: {fileID: 8144500347278212780, guid: e7160e3feaef14f48b29b5ec830d5aee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -26766,7 +26766,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -208.33987, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -27788,7 +27788,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1936426857
 RectTransform:
   m_ObjectHideFlags: 0
@@ -28172,7 +28172,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 381.5, y: -557}
+  m_AnchoredPosition: {x: 365, y: -557}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1963247194
@@ -28197,8 +28197,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: 'Appuyez sur SPACE pour activer l''ascenseur '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -28261,7 +28261,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: 60.309464, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0

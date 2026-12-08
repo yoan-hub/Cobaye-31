@@ -580,8 +580,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: COBAYE 31
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
-  m_sharedMaterial: {fileID: -385696638685143300, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e7160e3feaef14f48b29b5ec830d5aee, type: 2}
+  m_sharedMaterial: {fileID: 8144500347278212780, guid: e7160e3feaef14f48b29b5ec830d5aee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -605,8 +605,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 350
-  m_fontSizeBase: 350
+  m_fontSize: 296.6
+  m_fontSizeBase: 296.6
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -644,7 +644,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -201.10236, y: 0, z: -64.55386, w: 0}
+  m_margin: {x: -645.2958, y: 0, z: -549.6136, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -717,8 +717,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: COBAYE 31
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
-  m_sharedMaterial: {fileID: -385696638685143300, guid: b63a750c0d09c9844a7299688faaaa04, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: e7160e3feaef14f48b29b5ec830d5aee, type: 2}
+  m_sharedMaterial: {fileID: 8144500347278212780, guid: e7160e3feaef14f48b29b5ec830d5aee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -742,8 +742,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 350
-  m_fontSizeBase: 350
+  m_fontSize: 309.4
+  m_fontSizeBase: 309.4
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
@@ -781,7 +781,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -201.10236, y: 0, z: -64.55386, w: 0}
+  m_margin: {x: -715.8326, y: 0, z: -572.1568, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
@@ -935,8 +935,8 @@ MonoBehaviour:
 
 '
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1505,7 +1505,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 206, y: -98}
+  m_AnchoredPosition: {x: 206, y: -114}
   m_SizeDelta: {x: 1597, y: 779.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1919587227
@@ -1528,11 +1528,14 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: "Vous \xEAtes emprisonn\xE9e dans un laboratoire remplis de machines...vous
-    ne savez pas qui ni quoi vous a men\xE9 l\xE0, mais votre but est simple...sortir"
+  m_text: "Vous \xEAtes emprisonn\xE9 dans le laboratoire sous-terrain Atlas, vous
+    ne savez pas s\u2019il y reste d\u2019autre humains en vie. Vous ne savez pas
+    ce qui se trouve \xE0 l\u2019ext\xE9rieur, mais apr\xE8s avoir v\xE9cu cach\xE9
+    toute votre vie, vous d\xE9sirer le d\xE9couvrir. Vous n\u2019avez qu\u2019un
+    seul probl\xE8me\u2026les machines seront pr\xE8s a tout pour vous arr\xEAter\u2026\r\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
-  m_sharedMaterial: {fileID: -6983590294223874928, guid: e2fb08a07dd435747a7bfac0b372a46f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
+  m_sharedMaterial: {fileID: 6884345997269708908, guid: ab9c9b8ecd92e7a4e8f6d44e473646ce, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1556,8 +1559,8 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 125
-  m_fontSizeBase: 125
+  m_fontSize: 88.8
+  m_fontSizeBase: 88.8
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
